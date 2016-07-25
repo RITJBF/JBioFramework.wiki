@@ -3,8 +3,8 @@ Welcome to the JBioFramework wiki!
 The software is comprised of 4 Main simulations:
 - [Ionex](): Ion Exchange Chromatography 
 - [Electro1D](): 1-Dimensional Electrophoresis
-- [Electro2D](): 2-Dimensional Electrophoresis
-- [MassSpec]():  Tandem Mass Spectrometer
+- [Electro2D](https://github.com/RITJBF/JBioFramework/wiki/Electro2D): 2-Dimensional Electrophoresis
+- [MassSpec](https://github.com/RITJBF/JBioFramework/wiki/MassSpec):  Tandem Mass Spectrometer
 
 ... and a viewer for [ChemAxon](https://www.chemaxon.com/)'s [MarvinSketch](https://www.chemaxon.com/products/marvin/marvinsketch/).
 
