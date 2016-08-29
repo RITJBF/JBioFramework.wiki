@@ -17,7 +17,7 @@ The pedagogical principles behind the software, its connection to the
   BLOOM Taxonomy, and the problem sets created to evaluate this learning
   are elaborated upon [here]().
 
-To see the current plan we have for development, go over to the [Roadmap](): Roadmap Wiki Page
+To see the current plan we have for development, go over to the [Roadmap](): Wiki Page
 
 
   
