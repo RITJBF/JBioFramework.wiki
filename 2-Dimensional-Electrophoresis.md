@@ -1,10 +1,4 @@
-2D-Electrophoresis 
-===============
 The 2D electro1DMain simulation can accept input in three different file formats: FASTA, Genbank, and Protein Data Bank. Individual protein spots in the final output are linked to data about that protein and to external databases. In addition to the on-screen simulation of the separation process, the application also generates output in the form of HTML and spreadsheet files that contain sequence, function, molecular weight and pI values.
-
-<!--
-[TOC]
--->
 
 #Loading Proteins onto Gel
 
