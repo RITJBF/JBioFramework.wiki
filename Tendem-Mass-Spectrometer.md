@@ -1,6 +1,3 @@
-Tandem Mass Spectrometer
-====================
-
 The Tandem Mass Spectrometry simulation can accept manual input, fasta file input, and input from the 2D Electrophoresis simulation. The simulation runs a mass spectrum of the inputted protein sequence and can run a second mass spectrum of individual peptide fragments.
 
 #Entering a Peptide Sequence
