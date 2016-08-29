@@ -20,7 +20,7 @@ This is the Roadmap page where our plans for future development will be listed.
 
 ### Stage 4
 - [ ] Beryllium Release
-    - [ ] Added High-Performance Liquid Chromatography (HPLC) simulation
+    - [ ] Add High-Performance Liquid Chromatography (HPLC) simulation
     - [ ] Update to current version of Marvin Sketch
 
 ## Future Plans 
